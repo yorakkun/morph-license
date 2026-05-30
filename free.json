@@ -2,9 +2,9 @@
   "version": 1,
   "payload": {
     "tier": "free",
-    "valid_until": "2027-05-30",
-    "issued_at": "2026-05-30",
-    "license_id": "0cd056e1-9b02-40b7-8c28-30f566aaf084"
+    "valid_until": "2026-08-31",
+    "issued_at": "2026-05-31",
+    "license_id": "688a1a32-0211-4748-95b2-c7fa6d06d875"
   },
-  "signature": "x8hozWRPsuDIO+b3XXDY3B2Me6ioSr6ZlIdzMF6d8xeLcJ6Kkq9sgKPRxzWLySSseIidtupAyT+/BWcremmEAg=="
+  "signature": "NQZqaCqde9nUUt4B428SagrErkcu0pdOG3A0MT9gl/3teaBbK004IC3IHB/8uSD6yh5QJaygqQwMEg61ezfoCw=="
 }
