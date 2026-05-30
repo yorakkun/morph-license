@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "payload": {
+    "tier": "free",
+    "valid_until": "2027-05-30",
+    "issued_at": "2026-05-30",
+    "license_id": "0f0ba2a2-c815-4ea3-b52c-7d1f471d2703"
+  },
+  "signature": "18/avjN3Y8wILt5andeIwGS7TStVmHr6+jntYOsbDLmxW99h+Pkix1enLeCB2vYC6fkqkN6YJePP4qr+VyJnAw=="
+}
